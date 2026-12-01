@@ -1,0 +1,6 @@
+{
+  "name": "token-saver",
+  "version": "0.1.0",
+  "description": "탐색·출력·응답을 줄이고 .session/STATE.md 체크포인트로 세션을 이어가는 토큰 절약 스킬",
+  "author": { "name": "김민규" }
+}

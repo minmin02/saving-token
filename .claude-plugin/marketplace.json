@@ -1,0 +1,11 @@
+{
+  "name": "saving-token",
+  "owner": { "name": "김민규" },
+  "plugins": [
+    {
+      "name": "token-saver",
+      "source": "./",
+      "description": "토큰 절약 + 세션 체크포인트 스킬"
+    }
+  ]
+}
